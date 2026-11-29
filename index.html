@@ -240,12 +240,25 @@ button:hover { background:#315457; }
 
 .sketch {
 
+  width:100%;
+
+  aspect-ratio:8 / 5;
+
+  margin:3px auto 7px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
   font-size:2rem;
 
-  line-height:1.35;
+  background-repeat:no-repeat;
 
-  margin:3px 0 7px;
+  background-size:600% 400%;
 
+  background-position:var(--sprite-x) var(--sprite-y);
 }
 
 .place {
